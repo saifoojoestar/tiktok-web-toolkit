@@ -4,9 +4,10 @@
 
 **Bulk unrepost, unlike, unfavorite, smart unfollow, and follow back on TikTok Web. 100% local in your browser.**
 
-[![Website](https://img.shields.io/badge/Website-pyratelabs.com-22D3EE?style=flat-square&logo=googlechrome&logoColor=0B0D12)](https://pyratelabs.com)
-[![Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-141821?style=flat-square)](https://pyratelabs.com/#toolkit)
-[![Privacy](https://img.shields.io/badge/Tracking-0%20KB%20Local%20Only-141821?style=flat-square)](https://pyratelabs.com/privacy)
+[![Add to Chrome](https://img.shields.io/badge/Chrome%20Web%20Store-Add%20to%20Chrome-22D3EE?style=flat-square&logo=googlechrome&logoColor=0B0D12)](https://chromewebstore.google.com/detail/tiktok-web-toolkit/pfchgoihdkcpmihhigblbemkbkojgjib)
+[![Website](https://img.shields.io/badge/Website-pyratelabs.com-141821?style=flat-square)](https://pyratelabs.com/tiktok-toolkit)
+[![Version](https://img.shields.io/badge/Version-v1.0.0-141821?style=flat-square)](https://chromewebstore.google.com/detail/tiktok-web-toolkit/pfchgoihdkcpmihhigblbemkbkojgjib)
+[![Privacy](https://img.shields.io/badge/v1.0.0-Zero%20Data%20Collection-141821?style=flat-square)](https://pyratelabs.com/privacy#tiktok-toolkit)
 
 <br />
 
@@ -64,9 +65,9 @@
 
 ## Installation
 
-Install from the **Chrome Web Store** (works on Chrome, Brave, Edge, and Arc):
+Install directly from the **[Chrome Web Store](https://chromewebstore.google.com/detail/tiktok-web-toolkit/pfchgoihdkcpmihhigblbemkbkojgjib)** (works on Chrome, Brave, Edge, and Arc):
 
-1. Open [pyratelabs.com](https://pyratelabs.com) or search **TikTok Web Toolkit** by `saifoojoestar` on the Chrome Web Store.
+1. Open the **[TikTok Web Toolkit Chrome Web Store page](https://chromewebstore.google.com/detail/tiktok-web-toolkit/pfchgoihdkcpmihhigblbemkbkojgjib)**.
 2. Click **Add to Chrome**.
 3. Open `https://www.tiktok.com`, sign in, open the extension popup, pick a tool and speed preset, and click **Start**.
 
@@ -83,3 +84,5 @@ This repository is the public home for releases, documentation, feature requests
 ---
 
 Built by **saifoojoestar** at [PyrateLabs](https://pyratelabs.com).
+
+<sub>PyrateLabs is an independent studio and is not affiliated with, endorsed by, or sponsored by TikTok, ByteDance, or any third-party platform. All product names, logos, and trademarks are the property of their respective owners.</sub>
